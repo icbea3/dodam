@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>건강검진 결과 · 도담 동물병원</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1e8;--card:#fffdf9;--ink:#2b2622;--muted:#6d6258;--faint:#9a8e82;--line:#eee3d3;--g:#24584a;--g2:#3d7a66;--gw:#e6f2ec;--red:#b42318;--redw:#fff1ef;--blue:#2563a8;--bluew:#eaf2fb;--org:#b35400;--orgw:#fdf0e1;--yel:#8a5a00;--yelw:#fdf4d8}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'IBM Plex Sans KR',system-ui,-apple-system,sans-serif;font-size:15.5px;line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:560px;margin:0 auto;padding:0 14px 40px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 4px 10px;font-size:13px;color:var(--muted)}
+.top b{color:var(--g);font-size:15px}
+.hero{background:linear-gradient(135deg,#fdeede 0,#e6f2ec 100%);border-radius:24px;padding:20px 22px;display:flex;align-items:center;gap:14px}
+.hero .t{flex:1;min-width:0}
+.hero small{display:block;color:#8a6a4f;font-size:13.5px}
+.hero h1{margin:4px 0 6px;font-family:'Gowun Dodum',sans-serif;font-weight:400;font-size:27px;line-height:1.3}
+.hero .d{font-size:13px;color:var(--muted)}
+.hero svg{flex:none}
+.pinfo{display:flex;flex-wrap:wrap;gap:6px;margin:12px 2px 0}
+.pinfo span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:13px;color:var(--muted)}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:12px 0 10px;margin-top:6px}
+.tabs button{border:0;background:#fff;border-radius:12px;padding:10px 2px;font:inherit;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;min-height:44px}
+.tabs button[aria-selected="true"]{background:var(--g);color:#fff}
+section[hidden]{display:none}
+h2{font-family:'Gowun Dodum',sans-serif;font-weight:400;font-size:21px;margin:18px 4px 10px;color:var(--g)}
+h3{font-size:15px;margin:0 0 4px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:14px 16px;margin-bottom:10px}
+.gl{display:flex;gap:12px;align-items:flex-start;border-radius:18px;padding:13px 16px;margin-bottom:8px;border:1.5px solid}
+.gl i{flex:none;width:12px;height:12px;border-radius:50%;margin-top:7px}
+.gl span{display:block;font-size:13px;color:var(--muted)}
+.gl b{display:block;font-size:16.5px;line-height:1.45}
+.gl.r{background:var(--redw);border-color:#f5cfca}.gl.r i{background:var(--red)}
+.gl.g{background:#f0f8f2;border-color:#cfe6d6}.gl.g i{background:#1e7a46}
+.gl.b{background:var(--bluew);border-color:#d3e3f3}.gl.b i{background:#3f86c4}
+.gl ol{margin:2px 0 0;padding-left:20px;font-weight:700;font-size:16px}
+.gl ol em{display:block;font-style:normal;font-weight:400;font-size:14px;color:var(--muted)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:4px 0 10px}
+.tiles div{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:8px 4px;text-align:center}
+.tiles span{display:block;font-size:11.5px;color:var(--muted)}
+.tiles b{font-size:22px}
+.lead{background:var(--gw);border-radius:18px;padding:14px 16px;font-size:15px;white-space:pre-wrap;margin-bottom:10px}
+.cm{background:#f3eefb;border-radius:14px;padding:10px 14px;font-size:14px;color:#4a3f63;margin-bottom:10px}
+.cm b{color:#5b3fa0;margin-right:4px}
+.row{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:8px;border-left-width:6px}
+.row .h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.row .h b{font-size:16px}
+.row .h small{color:var(--faint);font-size:12.5px}
+.tag{margin-left:auto;font-size:12px;font-weight:700;border-radius:999px;padding:1px 10px;white-space:nowrap}
+.t-worsen{background:#fde8e6;color:var(--red)}.t-persist{background:var(--orgw);color:var(--org)}.t-watch{background:var(--yelw);color:var(--yel)}.t-improve{background:#e2f3e8;color:#1e7a46}.t-stable,.t-hold{background:#f0eeea;color:var(--muted)}
+.c-worsen{border-left-color:var(--red)}.c-persist{border-left-color:#c25e00}.c-watch{border-left-color:#d9a42b}.c-improve{border-left-color:#1e7a46}.c-stable,.c-hold{border-left-color:#d9d2c6}
+.vals{display:flex;align-items:baseline;gap:14px;margin-top:4px;flex-wrap:wrap}
+.vals .now{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+.vals .now.H{color:var(--red)}.vals .now.L{color:var(--blue)}
+.vals .prev,.vals .rng{font-size:13px;color:var(--muted)}
+.bar{position:relative;height:8px;border-radius:99px;background:#efe8dc;margin:10px 0 4px}
+.bar .ok{position:absolute;top:0;bottom:0;background:#cfe6d6;border-radius:99px}
+.bar .pt{position:absolute;top:50%;width:14px;height:14px;border-radius:50%;transform:translate(-50%,-50%);border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.desc{font-size:13.5px;color:var(--muted);margin-top:4px}
+.more{display:block;width:100%;border:1.5px dashed #d9cbb5;background:transparent;border-radius:14px;padding:12px;font:inherit;font-weight:600;color:var(--g);cursor:pointer;margin:6px 0 10px;min-height:44px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff;border-radius:14px;overflow:hidden}
+th{background:#f7f1e8;color:var(--muted);font-weight:600;font-size:12px;padding:7px 8px;text-align:right}
+td{padding:7px 8px;border-top:1px solid #f4ede3;text-align:right;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+td.H{color:var(--red);font-weight:700}td.L{color:var(--blue);font-weight:700}
+tr.grp td{background:#fbf7f1;font-weight:700;color:var(--muted);font-size:12px}
+.chart{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:12px 14px;margin-bottom:10px}
+.chart .h{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.chart .h b{font-size:15.5px}
+.chart svg{display:block;width:100%;height:auto}
+.note{font-size:13px;color:var(--muted);margin:4px 4px 10px}
+.fd{border-left-width:6px}
+.lv{display:inline-block;color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:1px 10px;margin-right:6px}
+.fd p{margin:6px 0 0;font-size:14.5px}
+.warn{background:#fff6ec;border-radius:12px;padding:8px 12px;margin-top:8px;font-size:14px}
+.when{font-size:13.5px;color:var(--muted);margin-top:6px}
+ol.plan{list-style:none;margin:0;padding:0;counter-reset:n}
+ol.plan li{counter-increment:n;position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:11px 14px 11px 50px;margin-bottom:8px;font-size:14.5px}
+ol.plan li::before{content:counter(n);position:absolute;left:12px;top:11px;width:26px;height:26px;border-radius:50%;background:var(--g2);color:#fff;font-weight:700;font-size:13px;line-height:26px;text-align:center}
+ol.plan small{display:block;color:var(--muted);font-size:13px}
+.next{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.next div{background:#fdeede;border-radius:16px;padding:12px 14px}
+.next span{display:block;font-size:12.5px;color:#8a6a4f}
+.next b{font-size:16px}
+.rc{background:#f3eefc;border-radius:16px;padding:10px 14px;margin-bottom:10px}
+.rc div{padding:6px 0;border-top:1px solid #e3daf5}.rc div:first-child{border-top:0}
+.rc b{display:inline-block;min-width:88px}
+.rc small{display:block;color:#5f5670;font-size:12.5px}
+.care{background:var(--gw);border-radius:18px;padding:12px 16px;margin-bottom:8px}
+.care b{color:var(--g);font-size:15.5px}
+.care p{margin:4px 0 0;font-size:14.5px}
+.care .prod{margin-top:8px;background:#fff;border-radius:10px;padding:6px 10px;font-size:13.5px}
+.care .prod span{background:var(--g2);color:#fff;border-radius:999px;font-size:11.5px;font-weight:700;padding:1px 8px;margin-right:6px}
+.call{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--g);color:#fff;border-radius:18px;padding:16px 20px;text-decoration:none;margin:18px 0 10px;min-height:44px}
+.call span{display:block;font-size:13px;opacity:.85}
+.call b{font-size:22px;letter-spacing:.02em}
+.foot{font-size:12px;color:var(--faint);line-height:1.6;margin:12px 4px 0}
+.empty{text-align:center;padding:80px 20px;color:var(--muted)}
+.empty h1{font-family:'Gowun Dodum',sans-serif;font-weight:400;color:var(--ink)}
+@media (max-width:380px){.hero h1{font-size:23px}.tiles b{font-size:19px}.tabs button{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"><div class="empty"><p>결과를 불러오는 중이에요…</p></div></div>
+<script>
+"use strict";
+(function(){
+var app=document.getElementById('app');
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function num(v){if(v==null||v===''||!isFinite(+v))return '–';return String(+(+v).toFixed(3));}
+function sd(d){return d?String(d).slice(2).replace(/-/g,'.'):'';}
+function kd(d){if(!d||!/^\d{4}-\d{2}-\d{2}$/.test(d))return d||'';var t=new Date(d+'T00:00:00');return t.getFullYear()+'년 '+(t.getMonth()+1)+'월 '+t.getDate()+'일 ('+'일월화수목금토'[t.getDay()]+')';}
+function telHref(p){return 'tel:'+String(p||'').replace(/[^0-9+]/g,'');}
+var LV={high:['즉시치료필요','#b42318'],mid:['통원치료필요','#c25e00'],info:['추적관찰','#1e7a46']};
+var GRP={CBC:'혈구 검사',CHEM:'혈청 화학',ELEC:'전해질',ENDO:'내분비'};
+
+function b64uToBytes(s){s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';var bin=atob(s),u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u;}
+function decode(h){
+  h=h.replace(/^#/,'');
+  if(h.indexOf('d=')===0)h=h.slice(2);
+  if(!h)return Promise.reject(new Error('empty'));
+  var kind=h.charAt(0),body=h.slice(1),bytes=b64uToBytes(body);
+  if(kind==='j')return Promise.resolve(JSON.parse(new TextDecoder().decode(bytes)));
+  if(kind==='z'){
+    if(typeof DecompressionStream==='undefined')return Promise.reject(new Error('old'));
+    var ds=new DecompressionStream('deflate-raw');
+    var stream=new Blob([bytes]).stream().pipeThrough(ds);
+    return new Response(stream).text().then(JSON.parse);
+  }
+  return Promise.reject(new Error('format'));
+}
+
+function petSVG(sp,sz){
+  var c='#3d7a66';
+  if(sp==='cat')return '<svg width="'+sz+'" height="'+sz+'" viewBox="0 0 100 100" aria-hidden="true"><path d="M22 30 L30 10 L42 26 Q50 24 58 26 L70 10 L78 30 Q86 42 84 56 Q80 80 50 82 Q20 80 16 56 Q14 42 22 30Z" fill="#fff" stroke="'+c+'" stroke-width="3"/><circle cx="38" cy="50" r="4" fill="'+c+'"/><circle cx="62" cy="50" r="4" fill="'+c+'"/><path d="M46 60 L50 64 L54 60" fill="none" stroke="'+c+'" stroke-width="3" stroke-linecap="round"/><path d="M20 58 L36 60 M20 66 L36 64 M80 58 L64 60 M80 66 L64 64" stroke="'+c+'" stroke-width="2" stroke-linecap="round"/></svg>';
+  return '<svg width="'+sz+'" height="'+sz+'" viewBox="0 0 100 100" aria-hidden="true"><path d="M26 32 Q14 30 12 48 Q12 62 22 60 L26 46Z" fill="#f2d9bd" stroke="'+c+'" stroke-width="3"/><path d="M74 32 Q86 30 88 48 Q88 62 78 60 L74 46Z" fill="#f2d9bd" stroke="'+c+'" stroke-width="3"/><path d="M26 34 Q50 18 74 34 Q84 52 76 70 Q64 86 50 86 Q36 86 24 70 Q16 52 26 34Z" fill="#fff" stroke="'+c+'" stroke-width="3"/><circle cx="40" cy="52" r="4" fill="'+c+'"/><circle cx="60" cy="52" r="4" fill="'+c+'"/><ellipse cx="50" cy="64" rx="6" ry="4.5" fill="'+c+'"/><path d="M44 72 Q50 77 56 72" fill="none" stroke="'+c+'" stroke-width="3" stroke-linecap="round"/></svg>';
+}
+
+function chartSVG(series,lo,hi){
+  var W=320,H=150,pl=34,pr=26,pt=14,pb=26;
+  var vs=series.map(function(s){return +s[1];}).concat([lo,hi]);
+  var mn=Math.min.apply(null,vs),mx=Math.max.apply(null,vs),pad=(mx-mn)*0.12||1;mn-=pad;mx+=pad;
+  var X=function(i){return series.length<2?(pl+W-pr)/2:pl+i*(W-pl-pr)/(series.length-1);};
+  var Y=function(v){return pt+(mx-v)*(H-pt-pb)/(mx-mn);};
+  var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="수치 변화 그래프">';
+  s+='<rect x="'+pl+'" y="'+Y(hi)+'" width="'+(W-pl-pr)+'" height="'+Math.max(1,Y(lo)-Y(hi))+'" fill="#e6f2ec"/>';
+  s+='<text x="'+(pl-4)+'" y="'+(Y(hi)+4)+'" font-size="10" fill="#9a8e82" text-anchor="end">'+esc(num(hi))+'</text>';
+  s+='<text x="'+(pl-4)+'" y="'+(Y(lo)+4)+'" font-size="10" fill="#9a8e82" text-anchor="end">'+esc(num(lo))+'</text>';
+  var d=series.map(function(p,i){return (i?'L':'M')+X(i).toFixed(1)+' '+Y(+p[1]).toFixed(1);}).join(' ');
+  s+='<path d="'+d+'" fill="none" stroke="#3d7a66" stroke-width="2.5" stroke-linejoin="round"/>';
+  series.forEach(function(p,i){var v=+p[1],col=v>hi?'#c0392b':v<lo?'#2563a8':'#3d7a66';
+    s+='<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="5" fill="'+col+'" stroke="#fff" stroke-width="2"/>';
+    s+='<text x="'+X(i)+'" y="'+(Y(v)-9)+'" font-size="11" font-weight="700" fill="'+col+'" text-anchor="middle">'+esc(num(v))+'</text>';
+    s+='<text x="'+X(i)+'" y="'+(H-8)+'" font-size="10.5" fill="#6d6258" text-anchor="'+(series.length>1&&i===series.length-1?'end':series.length>1&&i===0?'start':'middle')+'">'+esc(sd(p[0]))+'</text>';});
+  return s+'</svg>';
+}
+
+function barHTML(v,lo,hi,sc){
+  if(v==null||!isFinite(+v)||!isFinite(+lo)||!isFinite(+hi)||hi<=lo)return '';
+  var span=hi-lo,mn=Math.min(lo-span*0.5,v),mx=Math.max(hi+span*0.5,v),w=mx-mn||1;
+  var a=(lo-mn)/w*100,b=(hi-mn)/w*100,x=Math.min(98,Math.max(2,(v-mn)/w*100));
+  var col=sc==='H'?'#c0392b':sc==='L'?'#2563a8':'#3d7a66';
+  return '<div class="bar" aria-hidden="true"><div class="ok" style="left:'+a+'%;width:'+(b-a)+'%"></div><div class="pt" style="left:'+x+'%;background:'+col+'"></div></div>';
+}
+
+function render(D){
+  var h=D.h||{},pet=D.pet||{},g=D.g||{},n=D.n||{};
+  document.title=(pet.n||'우리 아이')+' '+(D.t||'건강검진')+' 결과 · '+(h.n||'');
+  var sp=pet.sp==='cat'?'고양이':pet.sp==='dog'?'강아지':'';
+  var info=[sp&&pet.b?sp+' · '+pet.b:(sp||pet.b),pet.sx,pet.ag,pet.w?pet.w+' kg':''].filter(Boolean);
+  var dates=(D.d||[]).map(sd).join(' · ');
+  var out='';
+  out+='<div class="top"><b>'+esc(h.n)+'</b><span>발행 '+esc(sd(D.i))+'</span></div>';
+  out+='<div class="hero"><div class="t"><small>'+esc(h.n)+'에서 보내드리는</small><h1>'+esc(pet.n||'우리 아이')+'의<br>'+esc(D.t||'건강검진')+' 결과예요</h1><div class="d">검사일 '+esc(dates||'—')+(D.pd?' · 지난 검사('+esc(sd(D.pd))+')와 비교':'')+'</div></div>'+petSVG(pet.sp,84)+'</div>';
+  if(info.length)out+='<div class="pinfo">'+info.map(function(x){return '<span>'+esc(x)+'</span>';}).join('')+'</div>';
+  out+='<nav class="tabs" role="tablist">'+[['s1','한눈에'],['s2','검사 결과'],['s3','변화 추이'],['s4','관리 계획']].map(function(t,i){return '<button role="tab" id="tb-'+t[0]+'" aria-controls="'+t[0]+'" aria-selected="'+(i===0)+'" data-tab="'+t[0]+'">'+t[1]+'</button>';}).join('')+'</nav>';
+
+  // s1
+  var s1='<h2>한눈에 보는 결과</h2>';
+  s1+='<div class="gl r"><i></i><div><span>치료가 필요한 부분</span><b>'+esc((g.f||[]).join(' · ')||'지금 치료가 필요한 부분은 없어요')+'</b></div></div>';
+  s1+='<div class="gl g"><i></i><div><span>좋아진 부분</span><b>'+esc((g.b||[]).length?g.b.slice(0,4).join(' · ')+(g.b.length>4?' 외':''):(D.pd?'이번에는 눈에 띄게 좋아진 항목이 없어요':'첫 검사라 비교할 이전 결과가 없어요'))+'</b></div></div>';
+  s1+='<div class="gl b"><i></i><div><span>핵심 관리사항</span>'+((g.k||[]).length?'<ol>'+g.k.map(function(x){return '<li>'+esc(x[0])+(x[1]?'<em>'+esc(x[1])+'</em>':'')+'</li>';}).join('')+'</ol>':'<b>지금처럼 정기 검진을 이어가 주세요</b>')+'</div></div>';
+  if(D.blood)s1+='<div class="tiles"><div><span>범위 벗어남</span><b>'+(n.abn||0)+'</b></div><div><span>우선 확인</span><b style="color:#b42318">'+(n.worsen||0)+'</b></div><div><span>관찰 필요</span><b style="color:#b35400">'+(n.watch||0)+'</b></div><div><span>좋아짐</span><b style="color:#1e7a46">'+(n.improve||0)+'</b></div></div>';
+  if(D.lead)s1+='<div class="lead">'+esc(D.lead)+'</div>';
+  if(D.cm)s1+='<div class="cm"><b>기저질환·복용 약</b>'+esc(D.cm)+'</div>';
+  out+='<section id="s1" role="tabpanel" aria-labelledby="tb-s1">'+s1+'</section>';
+
+  // s2
+  var s2='<h2>검사 결과</h2>';
+  var R=D.r||[];
+  if(R.length){
+    s2+='<p class="note">기준 범위를 벗어났거나 지난번과 달라진 항목이에요. 초록 띠가 기준 범위예요.</p>';
+    s2+=R.map(function(r){var code=r[0],plain=r[1],label=r[2],unit=r[3],lo=r[4],hi=r[5],cls=r[6],own=r[7],sc=r[8],v=r[9],pv=r[10],ds=r[12];
+      return '<div class="row c-'+esc(cls)+'"><div class="h"><b>'+esc(plain)+'</b><small>'+esc(label)+'</small><span class="tag t-'+esc(cls)+'">'+esc(own)+'</span></div>'+
+        '<div class="vals"><span class="now '+(sc!=='N'?esc(sc):'')+'">'+esc(num(v))+(sc==='H'?' ▲':sc==='L'?' ▼':'')+' <small style="font-size:13px;font-weight:400;color:#9a8e82">'+esc(unit)+'</small></span>'+(pv!=null?'<span class="prev">지난번 '+esc(num(pv))+'</span>':'')+'<span class="rng">기준 '+esc(num(lo))+'–'+esc(num(hi))+'</span></div>'+
+        barHTML(+v,+lo,+hi,sc)+(ds?'<div class="desc">'+esc(ds)+'</div>':'')+'</div>';}).join('');
+  }else if(D.blood){s2+='<div class="card">측정한 모든 항목이 기준 범위 안에 있고, 지난번과 비교해 눈에 띄는 변화가 없어요.</div>';}
+  else s2+='<div class="card">이번 검사는 영상 검사예요. 자세한 내용은 <b>관리 계획</b> 탭의 안내를 봐 주세요.</div>';
+  var ALL=D.all||[];
+  if(ALL.length){
+    s2+='<button class="more" id="morebtn" aria-expanded="false">전체 검사 결과 보기 ('+ALL.length+'개)</button><div id="allres" hidden><table><thead><tr><th>항목</th><th>지난번</th><th>이번</th><th>기준</th></tr></thead><tbody>';
+    var lastG='';
+    ALL.forEach(function(a){if(a[0]!==lastG){lastG=a[0];s2+='<tr class="grp"><td colspan="4">'+esc(GRP[a[0]]||a[0])+'</td></tr>';}
+      s2+='<tr><td>'+esc(a[1])+' <small style="color:#9a8e82">'+esc(a[3])+'</small></td><td>'+esc(num(a[8]))+'</td><td class="'+(a[6]!=='N'?esc(a[6]):'')+'">'+esc(num(a[7]))+(a[6]==='H'?' ▲':a[6]==='L'?' ▼':'')+'</td><td style="color:#9a8e82">'+esc(num(a[4]))+'–'+esc(num(a[5]))+'</td></tr>';});
+    s2+='</tbody></table><p class="note">▲ 기준보다 높음 · ▼ 기준보다 낮음</p></div>';
+  }
+  out+='<section id="s2" role="tabpanel" aria-labelledby="tb-s2" hidden>'+s2+'</section>';
+
+  // s3
+  var s3='<h2>변화 추이</h2>';
+  var CH=R.filter(function(r){return (r[11]||[]).length>1;});
+  if(CH.length){
+    s3+='<p class="note">초록 영역이 기준 범위예요. 빨간 점은 기준보다 높고, 파란 점은 낮은 값이에요.</p>';
+    s3+=CH.map(function(r){return '<div class="chart"><div class="h"><b>'+esc(r[1])+'</b><small style="color:#9a8e82">'+esc(r[3])+'</small><span class="tag t-'+esc(r[6])+'">'+esc(r[7])+'</span></div>'+chartSVG(r[11],+r[4],+r[5])+'</div>';}).join('');
+  }else s3+='<div class="card">'+(D.pd?'그래프로 보여드릴 만큼 달라진 항목이 없어요.':'첫 검사라 아직 비교할 기록이 없어요. 다음 검진부터 변화를 그래프로 보여드릴게요.')+'</div>';
+  out+='<section id="s3" role="tabpanel" aria-labelledby="tb-s3" hidden>'+s3+'</section>';
+
+  // s4
+  var s4='<h2>건강 상태 안내</h2>';
+  var F=D.f||[];
+  if(F.length)s4+=F.map(function(f){var lv=LV[f[0]]||LV.info;return '<div class="card fd" style="border-left-color:'+lv[1]+'"><h3><span class="lv" style="background:'+lv[1]+'">'+lv[0]+'</span>'+esc(f[1])+'</h3>'+(f[2]?'<p>'+esc(f[2])+'</p>':'')+(f[3]?'<div class="warn"><b>집에서 살펴봐 주세요:</b> '+esc(f[3])+'</div>':'')+(f[4]?'<div class="when"><b>추적:</b> '+esc(f[4])+'</div>':'')+'</div>';}).join('');
+  else s4+='<div class="card">이번 검사에서 추가로 확인이 필요한 항목은 없어요.</div>';
+  s4+='<h2>추가검사 · 재검 일정</h2>';
+  var PL=D.pl||[];
+  if(PL.length)s4+='<ol class="plan">'+PL.map(function(p){return '<li>'+(p[0]?'<b>'+esc(p[0])+':</b> ':'')+esc(p[1])+(p[2]?'<small>재검 시점: '+esc(p[2])+'</small>':'')+'</li>';}).join('')+'</ol>';
+  if((D.rc||[]).length)s4+='<div class="rc">'+D.rc.map(function(r){return '<div><b>'+esc(r[0])+'</b>'+esc(kd(r[1]))+(r[2]?' · '+esc(r[2]):'')+((r[3]||[]).length?'<small>다시 볼 항목: '+r[3].map(esc).join(', ')+'</small>':'')+'</div>';}).join('')+'</div>';
+  else if((D.nx||[]).length)s4+='<div class="next">'+D.nx.map(function(x){return '<div><span>'+esc(x[0])+'</span><b>'+esc(/^\d{4}-\d{2}-\d{2}$/.test(x[1])?kd(x[1]):x[1])+'</b></div>';}).join('')+'</div>';
+  if(!PL.length&&!(D.rc||[]).length&&!(D.nx||[]).length)s4+='<div class="card">현재 관리를 그대로 이어가 주세요.</div>';
+  var C=D.c||[];
+  if(C.length){s4+='<h2>집에서 해 주실 관리</h2>'+C.map(function(c){return '<div class="care">'+(c[0]?'<b>'+esc(c[0])+'</b>':'')+(c[1]?'<p>'+esc(c[1])+'</p>':'')+((c[2]||[]).length?'<div class="prod"><span>병원 추천 제품</span>'+c[2].map(esc).join(' · ')+'</div>':'')+'</div>';}).join('');}
+  out+='<section id="s4" role="tabpanel" aria-labelledby="tb-s4" hidden>'+s4+'</section>';
+
+  if(h.p)out+='<a class="call" href="'+esc(telHref(h.p))+'"><div><span>궁금한 점은 병원으로 연락 주세요</span><b>'+esc(h.p)+'</b></div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>';
+  out+='<div class="foot">'+(D.vet?'담당 수의사 '+esc(D.vet)+' · ':'')+esc(h.n)+(h.a?' · '+esc(h.a):'')+'<br>이 결과는 검사 수치와 이전 검사 대비 변화를 정리한 자료이며, 신체검사·증상·병력을 종합한 담당 수의사의 진료를 대신하지 않아요. 기준 범위는 검사 장비에 따라 다를 수 있어요.<br>이 링크에는 우리 아이 검사 결과가 담겨 있어요. 다른 사람에게 전달하지 말아 주세요.</div>';
+  app.innerHTML=out;
+
+  var tabs=app.querySelectorAll('.tabs button');
+  Array.prototype.forEach.call(tabs,function(b){b.addEventListener('click',function(){
+    Array.prototype.forEach.call(tabs,function(x){x.setAttribute('aria-selected',x===b?'true':'false');document.getElementById(x.dataset.tab).hidden=(x!==b);});
+    var nav=app.querySelector('.tabs');if(nav.getBoundingClientRect().top<0||window.scrollY>nav.offsetTop)window.scrollTo({top:nav.offsetTop,behavior:'smooth'});
+  });});
+  var mb=document.getElementById('morebtn');
+  if(mb)mb.addEventListener('click',function(){var a=document.getElementById('allres');a.hidden=!a.hidden;mb.setAttribute('aria-expanded',String(!a.hidden));mb.textContent=a.hidden?'전체 검사 결과 보기 ('+ALL.length+'개)':'전체 검사 결과 접기';});
+}
+
+function fail(msg){app.innerHTML='<div class="empty"><h1>결과를 열 수 없어요</h1><p>'+esc(msg)+'</p><p>병원에서 받은 링크를 다시 눌러 주시거나, 병원으로 문의해 주세요.</p></div>';}
+
+function load(){
+  if(!location.hash||location.hash.length<4){fail('링크에 검사 결과가 없어요.');return;}
+  decode(location.hash).then(function(D){if(!D||D.v!==1)throw new Error('ver');render(D);window.scrollTo(0,0);})
+  .catch(function(e){fail(e&&e.message==='old'?'휴대폰 브라우저가 오래돼서 결과를 열 수 없어요. 크롬이나 사파리를 최신으로 업데이트해 주세요.':'링크가 잘렸거나 손상된 것 같아요.');});
+}
+window.addEventListener('hashchange',load);
+load();
+})();
+</script>
+</body>
+</html>
